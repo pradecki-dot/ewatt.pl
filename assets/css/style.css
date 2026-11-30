@@ -125,3 +125,10 @@ a.card:hover{border-color:var(--accent);color:inherit}
   .lb{grid-template-columns:1fr;grid-template-rows:auto 1fr auto;justify-items:center}
   .lb-prev,.lb-next{width:44px;height:44px}
 }
+
+.card-ph .card-img,.ph-shot{display:flex;align-items:center;justify-content:center;background:
+  radial-gradient(ellipse at 50% 40%,#2a180f 0%,#10131a 70%);aspect-ratio:4/3;color:var(--accent);text-align:center}
+.card-ph .card-img span,.ph-shot span{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:clamp(2.4rem,8vw,4rem);letter-spacing:.08em;text-transform:uppercase}
+.badge-soon{display:inline-block;background:#2a160e;color:var(--accent);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .6rem;border-radius:999px}
+.ph-page{padding:3rem 0 4rem}
+.ph-shot{border-radius:var(--radius);border:1px solid var(--line);min-height:280px}

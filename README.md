@@ -19,6 +19,7 @@ Adres: `http://127.0.0.1:8102/`
 - `/motocykle/beast-m/`
 - `/motocykle/beast-m-homologacja/`
 - `/motocykle/beast-xs/`
+- `/motocykle/beast-l/`
 - `/baterie/`
 - `/ladowarki/`
 - `/o-ewatt/`
