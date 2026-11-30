@@ -127,8 +127,17 @@ a.card:hover{border-color:var(--accent);color:inherit}
 }
 
 .card-ph .card-img,.ph-shot{display:flex;align-items:center;justify-content:center;background:
-  radial-gradient(ellipse at 50% 40%,#2a180f 0%,#10131a 70%);aspect-ratio:4/3;color:var(--accent);text-align:center}
-.card-ph .card-img span,.ph-shot span{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:clamp(2.4rem,8vw,4rem);letter-spacing:.08em;text-transform:uppercase}
+  radial-gradient(ellipse at 50% 40%,#2a180f 0%,#10131a 70%);color:var(--accent);text-align:center}
+.card-ph .card-img{aspect-ratio:4/3}
+.ph-shot{aspect-ratio:16/10;border-radius:var(--radius);border:1px solid var(--line)}
+.ph-q{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:clamp(6.5rem,22vw,9.5rem);line-height:.85;letter-spacing:-.04em;color:var(--accent);user-select:none}
 .badge-soon{display:inline-block;background:#2a160e;color:var(--accent);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .6rem;border-radius:999px}
 .ph-page{padding:3rem 0 4rem}
-.ph-shot{border-radius:var(--radius);border:1px solid var(--line);min-height:280px}
+/* Beast XS card thumbnail only: scale so 14"/12" wheels are 2/3 of Beast-M 21"/18" in the same frame, same ground line.
+   Measured 2026-11-30 in 4:3 object-fit:cover crops:
+   Beast-M front (21") 306 px vertical / 323 px horizontal in 1066 px crop;
+   Beast XS front (14") 286 px vertical / 306 px horizontal in 900 px crop.
+   Displayed vertical ratio XS/M = (286/900)/(306/1066) = 1.107; desired 14/21 = 0.6667; scale = 0.602.
+   Ground: M front bottom 721/800 = 90.125%; XS front bottom 630/675 = 93.333%. */
+.card-xs .card-img{background:#000}
+.card-xs .card-img img{object-fit:cover;transform:translateY(-3.208%) scale(0.602);transform-origin:50% 93.333%}
