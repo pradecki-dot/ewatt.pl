@@ -141,3 +141,17 @@ a.card:hover{border-color:var(--accent);color:inherit}
    Ground: M front bottom 721/800 = 90.125%; XS front bottom 630/675 = 93.333%. */
 .card-xs .card-img{background:#000}
 .card-xs .card-img img{object-fit:cover;transform:translateY(-3.208%) scale(0.602);transform-origin:50% 93.333%}
+
+/* language dropdown — one control after Kontakt, also in the mobile menu */
+.lang-dd{position:relative}
+.lang-dd-btn{background:transparent;border:1px solid var(--line);color:var(--ink);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.1rem;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .55rem;border-radius:8px;cursor:pointer}
+.lang-dd-btn:hover,.lang-dd-btn[aria-expanded="true"]{border-color:var(--accent);color:var(--accent)}
+.lang-dd-menu{position:absolute;right:0;top:calc(100% + .4rem);margin:0;padding:.35rem 0;list-style:none;background:var(--bg2,#15170f);border:1px solid var(--line);border-radius:12px;min-width:10.5rem;z-index:20;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.lang-dd-menu[hidden]{display:none}
+.lang-dd-menu a{display:block;padding:.45rem .9rem;text-transform:none;letter-spacing:.04em;font-size:1.05rem;text-decoration:none;color:var(--ink);font-weight:600}
+.lang-dd-menu a:hover,.lang-dd-menu a[aria-current="true"]{color:var(--accent)}
+@media (max-width:900px){
+  .lang-dd{margin-top:.35rem}
+  .lang-dd-btn{align-self:flex-start}
+  .lang-dd-menu{position:static;border:0;box-shadow:none;background:transparent;padding:.15rem 0 .15rem .15rem;min-width:0}
+}

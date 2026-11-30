@@ -1,14 +1,554 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ewatt.pl/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/motocykle/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/motocykle/beast-m/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/motocykle/beast-m-homologacja/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/motocykle/beast-xs/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/motocykle/beast-l/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/baterie/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/ladowarki/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/o-ewatt/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/kontakt/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://ewatt.pl/polityka-prywatnosci/</loc><changefreq>weekly</changefreq></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://ewatt.pl/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/motocykle/beast-l/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-l/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/motocykle/beast-l/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-l/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/motocykle/beast-l/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-l/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/motocykle/beast-l/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-l/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/motocykle/beast-l/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-l/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-l/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/baterie/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/baterie/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/baterie/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/baterie/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/baterie/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/baterie/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/baterie/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/baterie/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/baterie/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/baterie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/baterie/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/ladowarki/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/ladowarki/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/ladowarki/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/ladowarki/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/ladowarki/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/ladowarki/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/ladowarki/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/ladowarki/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/ladowarki/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/ladowarki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/ladowarki/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/o-ewatt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/o-ewatt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/o-ewatt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/o-ewatt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/o-ewatt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/o-ewatt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/o-ewatt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/o-ewatt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/o-ewatt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/o-ewatt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/o-ewatt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/motocykle/beast-m/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/motocykle/beast-m/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/motocykle/beast-m/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/motocykle/beast-m/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/motocykle/beast-m/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/motocykle/beast-m-homologacja/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/motocykle/beast-m-homologacja/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/motocykle/beast-m-homologacja/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/motocykle/beast-m-homologacja/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/motocykle/beast-m-homologacja/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-m-homologacja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-m-homologacja/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/motocykle/beast-xs/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-xs/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/en/motocykle/beast-xs/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-xs/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/de/motocykle/beast-xs/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-xs/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/fr/motocykle/beast-xs/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-xs/"/>
+  </url>
+  <url>
+    <loc>https://ewatt.pl/zh/motocykle/beast-xs/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ewatt.pl/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ewatt.pl/en/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ewatt.pl/de/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ewatt.pl/fr/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ewatt.pl/zh/motocykle/beast-xs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ewatt.pl/motocykle/beast-xs/"/>
+  </url>
 </urlset>
