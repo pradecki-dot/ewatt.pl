@@ -155,3 +155,5 @@ a.card:hover{border-color:var(--accent);color:inherit}
   .lang-dd-btn{align-self:flex-start}
   .lang-dd-menu{position:static;border:0;box-shadow:none;background:transparent;padding:.15rem 0 .15rem .15rem;min-width:0}
 }
+/* product thumbnails in battery/charger tables */
+.specs .spec-thumb{display:block;width:120px;max-width:100%;height:auto;margin:0 0 .5rem;background:#fff;border-radius:8px}
