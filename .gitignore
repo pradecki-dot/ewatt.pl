@@ -1,2 +1,23 @@
+# OS junk
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+vendor/
+
+# Secrets and local-only data
+.env*
+*.bak
+NIE-WGRYWAC-dane-cennika/
